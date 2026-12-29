@@ -20,7 +20,7 @@
 
 ## About Us
 
-SAG Business Group is an enterprise technology and cybersecurity consulting organization built by cybersecurity practitioners with a mission to secure enterprises, educate the next generation, and strengthen communities, we operate through four specialized divisions — each with a dedicated purpose and team.
+SAG Business Group is an enterprise technology and cybersecurity consulting organization built by cybersecurity practitioners with a mission to secure enterprises, educate the next generation, and strengthen communities. We operate through four specialized divisions — each with a dedicated purpose and team.
 
 | Division | Focus |
 |----------|-------|
